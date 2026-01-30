@@ -1,0 +1,10 @@
+{
+  "name": "seanime-jkanime",
+  "version": "1.0.0",
+  "description": "Proveedor de contenido JKanime para Seanime (stream + enlaces de descarga).",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
